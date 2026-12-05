@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+Content/Brick_Materials/Textures/Stylized_artisan_brick_wall/Brick_Wall_13_Normal.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Brick_Materials/Textures/Stylized_fantasy_brick/Brick_Wall_12_Normal.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Brick_Materials/Textures/Stylized_red_brick/Brick_Wall_04_Normal.uasset filter=lfs diff=lfs merge=lfs -text
